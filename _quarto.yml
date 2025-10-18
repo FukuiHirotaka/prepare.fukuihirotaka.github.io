@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Hirotaka Fukui"
+  logo: 
+  navbar:
+    right:
+      - text: "Home"
+        href: index.qmd
+      - about.qmd
+
+format:
+  html:
+    theme: quartz
+    css: styles.css
+    toc: true
+
